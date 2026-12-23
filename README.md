@@ -4,6 +4,8 @@ ProductLens reads phone reviews, finds which feature the customer is talking abo
 
 > "Great display but poor battery" -> **Display: Positive**, **Battery: Negative**
 
+**Live app:** https://phone-review-lens.streamlit.app
+
 **CIC-401 Natural Language Processing, UIT University, Project 5**
 
 | Group 03 | Roll number | Part of the project | Video |
